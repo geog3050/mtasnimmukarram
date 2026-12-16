@@ -1,6 +1,6 @@
 <div align="center">
 
-# Cedar River Flood Susceptibility
+# Cedar River Flood Susceptibility Mapping
 ## Automated Mapping with LightGBM and Open GIS Data
 
 ### SEES 3050 Final Project — University of Iowa
