@@ -2,7 +2,7 @@
 
 # Mirza Md Tasnim Mukarram
 
-## SEES 3050 Geospatial Programming — Course Portfolio
+## SEES 3050 Geospatial Programming: Course Portfolio
 ### University of Iowa · Fall 2026
 
 **Hydroclimatic Extremes | Machine Learning | Satellite Remote Sensing**
