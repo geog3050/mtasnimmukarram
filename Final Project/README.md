@@ -113,7 +113,7 @@ terrain position and wetness, vegetation cover, and proximity to drainage and ro
   <sub>Six of the nine conditioning factors. Full audit — dimensions, valid cells, min/median/max — in <a href="./output/raster_audit.csv">output/raster_audit.csv</a>.</sub>
 </p>
 
-### An honest note on sources
+### Note on sources
 
 My proposal named the Forest And Buildings removed Copernicus DEM (FABDEM), EPSG:26915,
 and OpenStreetMap (OSM) roads. The ready dataset reuses the aligned stack from my separate
@@ -134,7 +134,7 @@ The factor meanings are unchanged; I document the actual sources rather than the
 
 ---
 
-## Workflow
+## Workflow Model
 
 <p align="center">
   <img src="./assets/workflow.svg" alt="Automated GIS and machine-learning workflow" width="100%">
