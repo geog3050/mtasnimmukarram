@@ -2,13 +2,10 @@
 
 # Mirza Md Tasnim Mukarram
 
-## SEES 3050 Geospatial Programming — Course Portfolio
+## SEES 3050 Geospatial Programming: Course Portfolio
 ### University of Iowa · Fall 2026
-
 **Hydroclimatic Extremes | Machine Learning | Satellite Remote Sensing**
-
 **Disaster Risk Reduction & Early Warning Systems**
-
 <p>
   <a href="https://ee-phdstudentuiowa.projects.earthengine.app/view/floodcedarlgbm">
     <img src="https://img.shields.io/badge/Launch-Live%20GEE%20App-2E7D32?style=for-the-badge&logo=googleearth&logoColor=white" alt="Launch Live Google Earth Engine App">
@@ -20,7 +17,6 @@
     <img src="https://img.shields.io/badge/Portfolio-mirza9003.github.io-6A1B9A?style=for-the-badge" alt="Personal portfolio">
   </a>
 </p>
-
 <p>
   <img src="https://img.shields.io/badge/Inventory-Sentinel--1%20SAR-6A1B9A?style=flat-square" alt="Sentinel-1 SAR inventory">
   <img src="https://img.shields.io/badge/Resolution-30%20m-C62828?style=flat-square" alt="30 metre resolution">
@@ -28,13 +24,10 @@
   <img src="https://img.shields.io/badge/ROC--AUC-0.913-00796B?style=flat-square" alt="ROC-AUC 0.913">
   <img src="https://img.shields.io/badge/Basin-6%20HUC8%20Subwatersheds-00796B?style=flat-square" alt="Six HUC8 subwatersheds">
 </p>
-
 </div>
-
 <p align="center">
   <img src="./Final%20Project/assets/susceptibility_map.svg" alt="Cedar River Basin flood susceptibility map classified by Jenks natural breaks" width="78%">
 </p>
-
 <p align="center">
   <sub>
     Cedar River Basin flood susceptibility (LightGBM, 30 m), five Jenks natural-break classes.
@@ -43,31 +36,18 @@
     This is a relative susceptibility score, not a flood probability or depth.
   </sub>
 </p>
-
 ---
-
 ## 🎓 Affiliation
 
 a. IIHR—Hydroscience and Engineering, Department of Civil & Environmental Engineering
-
-b. Informatics, Department of Computer Science
-
-The University of Iowa, United States
-
+b. Informatics, Department of Computer Science, The University of Iowa, United States
 🛰️ **Research focus:** Remote sensing, hydroclimatic extremes, geospatial artificial intelligence
-
 🚨 **Applications:** Flood risk, drought monitoring, early warning systems
-
 🧠 **Methods:** Machine learning, deep learning, geospatial modeling
-
 ---
-
 ## Final Project
-
 ### [Automated Flood Susceptibility Mapping of the Cedar River Basin with LightGBM](Final%20Project/)
-
 **A reproducible GIS workflow that learns where flooding has been observed in the Cedar River Basin and maps relative flood susceptibility at 30 m — from satellite inventory to a web-ready raster.**
-
 An automated GIS and machine-learning workflow across the six HUC8 subwatersheds
 of the Cedar River Basin (Iowa + Minnesota) at 30 m resolution. Nine GIS
 conditioning factors and a Sentinel-1 observed flood inventory
