@@ -41,9 +41,11 @@
 
 a. IIHR—Hydroscience and Engineering, Department of Civil & Environmental Engineering
 b. Informatics, Department of Computer Science, The University of Iowa, United States
-🛰️ **Research focus:** Remote sensing, hydroclimatic extremes, geospatial artificial intelligence
-🚨 **Applications:** Flood risk, drought monitoring, early warning systems
-🧠 **Methods:** Machine learning, deep learning, geospatial modeling
+
+🛰️ Research focus: Remote sensing, hydroclimatic extremes, geospatial artificial intelligence
+🚨 Applications: Flood risk, drought monitoring, early warning systems
+🧠 Methods: Machine learning, deep learning, geospatial modeling
+
 ---
 ## Final Project
 ### [Automated Flood Susceptibility Mapping of the Cedar River Basin with LightGBM](Final%20Project/)
