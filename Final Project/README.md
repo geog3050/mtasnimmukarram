@@ -153,6 +153,24 @@ The factor meanings are unchanged; I document the actual sources rather than the
 7. **Summarise by subwatershed** — mean score and share of area above threshold for each of the six HUC8 units.
 
 ---
+## Response to Instructor Feedback
+
+> *How the proposal feedback was addressed in this final project* — each point
+> below is implemented in the notebook/README, not just planned.
+
+| Feedback point | How it is addressed here |
+|---|---|
+| Spell out abbreviations at first use | HUC8, DSM, DEM, TWI, NDVI, USGS, NHDPlus HR, RTC and LightGBM are expanded at first mention (Study Area, Flood Conditioning Factors, Project Overview). |
+| Cite literature justifying the nine factors and LightGBM | Factor rationale is stated with the factor table; supporting references are listed under *References*. |
+| Emphasise the GIS workflow; keep tuning minimal | Fixed, documented LightGBM settings; the README and notebook state explicitly that this is a workflow project, not a tuning contest (Project Overview, Method in Brief). |
+| State what was reused vs. produced | *What I reused, and what this project produced* table above. |
+| Predictor snapshots with real dimensions/cell size/valid cells; inspection done, not planned | Predictor snapshot figure plus full raster audit (8,643 × 9,950 cells, 30 m, 22,517,332 valid basin cells; output/raster_audit.csv), run in the notebook. |
+| Document inventory source, dates and coverage; basin map | Sentinel-1 RTC via Microsoft Planetary Computer, Sep 2016 / Sep 2018 / Mar 2019, 3,127 flood + 7,414 non-flood locations; susceptibility/basin map at the top. |
+| Basin/subwatershed derivation and data timestamps | WBD HUC8 polygons (not DEM-delineated); HydroRIVERS download date and TIGER/Line 2024 stated in the factor table; honest source-difference note above. |
+| Expanded workflow diagram matching the text, with intermediate products, parameters and objectives | *Workflow* diagram (straight-arrow, seven stages) with the numbered stage list directly below it; block size, threshold and seed are documented in the notebook/output/run_config.json. |
+| Baselines and a stated metric | Logistic regression, frequency-ratio GIS index and null/majority baselines on identical spatial folds; ROC-AUC, average precision, precision/recall/F1 and confusion matrix reported. |
+| Documentation plan | This README, input/README_INPUT.md, output/README_OUTPUT.md, processing log and run configuration are included in the repository. |
+| ArcGIS API for Python as optional hosted layer | Noted under *Run It Yourself*: core workflow is open-source Colab/Python with no ArcGIS account required; ArcGIS hosted layers are an optional extra. |
 
 ## Project Overview
 
