@@ -97,15 +97,9 @@ the notebook in Google Colab, and the full results.
 
 ## About Me
 
-Doctoral researcher at the University of Iowa. I work on flood susceptibility,
-urban flood risk, remote sensing, radar-based precipitation, and machine
-learning for disaster resilience.
+Currently I am doing masters in Geoinformatics and will start my PhD in Civil & Environmental Engineering from next month at the University of Iowa. I work on flood susceptibility,urban flood risk, remote sensing, radar-based precipitation, and machine learning for disaster resilience.
 
-Recent publication: Mukarram, Linderman & Shokrana (2026),
-*Where floods meet cities: National-scale assessment of flood susceptibility
-and urban exposure priority in Bangladesh*,
-Environmental Impact Assessment Review.
-[DOI: 10.1016/j.eiar.2026.108880](https://doi.org/10.1016/j.eiar.2026.108880)
+
 
 📫 **Contact:** [mtasnimmukarram@uiowa.edu](mailto:mtasnimmukarram@uiowa.edu)
 
